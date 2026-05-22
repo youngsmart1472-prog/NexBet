@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Login — NexBet</title>
+<meta name="description" content="Login to your NexBet account."/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="loader-screen"><div class="loader-ball"></div><div class="lbl">NEXBET</div></div>
+
+<nav class="navbar-nb"><div class="navbar-inner">
+  <a href="index.html" class="brand"><span class="brand-logo">N</span><span><span class="brand-name">NEXBET</span><span class="brand-tag">PREDICT SMARTER. WIN BIGGER.</span></span></a>
+  <div class="nav-spacer"></div>
+  <a href="signup.html" class="btn-gold">Join Now</a>
+</div></nav>
+
+<div class="auth-bg"></div>
+<div class="auth-wrap">
+  <form class="auth-card reveal" onsubmit="event.preventDefault();window.location.href='index.html'">
+    <h1 class="auth-title">Welcome Back</h1>
+    <p class="auth-sub">Sign in to place bets, check odds, and claim bonuses.</p>
+    <div class="field"><label>Email or Phone</label><input class="input" required placeholder="you@email.com"/></div>
+    <div class="field"><label>Password</label><input class="input" type="password" required placeholder="••••••••"/></div>
+    <div class="row-between">
+      <label class="check"><input type="checkbox" checked/> Remember me</label>
+      <a href="#" class="link-gold">Forgot password?</a>
+    </div>
+    <button class="btn-gold btn-full">Login</button>
+    <div class="divider">OR CONTINUE WITH</div>
+    <div class="socials">
+      <button type="button" class="soc-btn"><i class="fa-brands fa-google"></i>Google</button>
+      <button type="button" class="soc-btn"><i class="fa-brands fa-apple"></i>Apple</button>
+    </div>
+    <div class="auth-foot">Don't have an account? <a href="signup.html" class="link-gold">Sign up</a></div>
+  </form>
+</div>
+
+<footer id="site-footer"></footer>
+<script src="script.js"></script>
+</body></html>

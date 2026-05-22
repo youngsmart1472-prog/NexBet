@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"/>
+<title>NexBet — Predict Smarter. Win Bigger.</title>
+<meta name="description" content="NexBet: premium football prediction & virtual sportsbook. Live odds, best markets, ₦500,000 welcome bonus."/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d4af37'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial' font-weight='900' font-size='38' fill='%231a1300' font-style='italic'%3EN%3C/text%3E%3C/svg%3E"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="loader-screen">
+  <div class="loader-ball"></div>
+  <div class="lbl">NEXBET</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar-nb">
+  <div class="navbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-logo">N</span>
+      <span>
+        <span class="brand-name">NEXBET</span>
+        <span class="brand-tag">PREDICT SMARTER. WIN BIGGER.</span>
+      </span>
+    </a>
+    <div class="nav-spacer"></div>
+    <button class="icon-btn" aria-label="Search"><i class="fa fa-search"></i></button>
+    <a href="signup.html" class="btn-gold">Join Now</a>
+    <a href="login.html" class="btn-ghost d-none d-sm-inline-flex">Login</a>
+  </div>
+</nav>
+
+<main class="container-x">
+  <!-- HERO -->
+  <section class="hero reveal">
+    <div class="gold-particles"></div>
+    <button class="hero-arrow prev" aria-label="prev"><i class="fa fa-chevron-left"></i></button>
+    <button class="hero-arrow next" aria-label="next"><i class="fa fa-chevron-right"></i></button>
+    <div class="hero-slides">
+      <div class="hero-slide">
+        <img src="images/hero-1.jpg" alt="Welcome bonus"/>
+        <div class="hero-overlay">
+          <div class="hero-up">UP TO</div>
+          <div class="hero-amount">₦500,000</div>
+          <div class="hero-title">WELCOME BONUS</div>
+          <div class="hero-sub">Max your rewards on Sports &amp; Games</div>
+          <a class="btn-gold hero-cta" href="signup.html">Claim Now <i class="fa fa-chevron-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="images/stadium.jpg" alt="Live tonight"/>
+        <div class="hero-overlay">
+          <div class="hero-up">TONIGHT</div>
+          <div class="hero-amount">UCL</div>
+          <div class="hero-title">LIVE BOOSTED ODDS</div>
+          <div class="hero-sub">Real Madrid vs Manchester City — boosted markets all night</div>
+          <a class="btn-gold hero-cta" href="live-matches.html">Bet Live <i class="fa fa-bolt"></i></a>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="images/hero-2.jpg" alt="Cashback"/>
+        <div class="hero-overlay">
+          <div class="hero-up">DAILY</div>
+          <div class="hero-amount">10% CASHBACK</div>
+          <div class="hero-title">ON ACCUMULATORS</div>
+          <div class="hero-sub">5+ legs. Lose by one? Get cash back, every day.</div>
+          <a class="btn-gold hero-cta" href="predictions.html">View Tips <i class="fa fa-chart-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots"></div>
+  </section>
+
+  <!-- TOP NAV CARDS -->
+  <section class="nav-cards reveal">
+    <a href="index.html" class="nav-card active"><i class="fa-solid fa-house"></i>Home</a>
+    <a href="live-matches.html" class="nav-card"><i class="fa-solid fa-tower-broadcast"></i>Live<span class="dot"></span></a>
+    <a href="live-matches.html" class="nav-card"><i class="fa-solid fa-futbol"></i>Sports</a>
+    <a href="predictions.html" class="nav-card"><i class="fa-solid fa-vr-cardboard"></i>Virtual</a>
+    <a href="predictions.html" class="nav-card"><i class="fa-solid fa-trophy"></i>Best Odds</a>
+    <a href="betslip.html" class="nav-card"><i class="fa-solid fa-ticket"></i>Booking<br/>Codes</a>
+    <a href="leaderboard.html" class="nav-card"><i class="fa-regular fa-star"></i>My Matches</a>
+  </section>
+
+  <!-- CATEGORY ROW -->
+  <section class="cat-row reveal">
+    <a href="live-matches.html" class="cat"><span class="ic"><i class="fa-solid fa-futbol"></i></span>Soccer</a>
+    <a href="live-matches.html" class="cat"><span class="ic"><i class="fa-solid fa-basketball"></i></span>Basketball</a>
+    <a href="live-matches.html" class="cat"><span class="ic"><i class="fa-solid fa-table-tennis-paddle-ball"></i></span>Tennis</a>
+    <a href="live-matches.html" class="cat"><span class="ic"><i class="fa-solid fa-vr-cardboard"></i></span>Virtuals</a>
+    <a href="predictions.html" class="cat hot"><span class="badge">HOT</span><span class="ic"><i class="fa-solid fa-trophy"></i></span>Best Odds</a>
+    <a href="betslip.html" class="cat"><span class="ic"><i class="fa-solid fa-ticket"></i></span>Booking<br/>Codes</a>
+    <a href="live-matches.html" class="cat"><span class="ic"><i class="fa-solid fa-grip"></i></span>All</a>
+  </section>
+
+  <!-- LIVE MATCHES -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-tower-broadcast"></i> LIVE MATCHES</div>
+      <a href="live-matches.html" class="sec-link">View All <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="chips">
+      <button class="chip active"><i class="fa fa-bolt"></i>All</button>
+      <button class="chip"><i class="fa-solid fa-futbol"></i>Football</button>
+      <button class="chip"><i class="fa-solid fa-basketball"></i>Basketball</button>
+      <button class="chip"><i class="fa-solid fa-table-tennis-paddle-ball"></i>Tennis</button>
+      <button class="chip"><i class="fa-solid fa-hockey-puck"></i>Ice Hockey</button>
+      <button class="chip"><i class="fa-solid fa-volleyball"></i>Volley</button>
+    </div>
+
+    <article class="match">
+      <div class="match-head">
+        <span class="league"><i class="fa-solid fa-globe globe"></i> UEFA Champions League</span>
+        <span class="live-pill">LIVE</span><span class="time">78'</span>
+        <span class="right"><i class="fa fa-signal"></i><span class="plus">+128</span></span>
+      </div>
+      <div class="match-body">
+        <div class="team"><span class="crest">RM</span>Real Madrid</div>
+        <div class="score">2 <span class="dash">-</span> 1</div>
+        <div class="team r">Manchester City<span class="crest">MC</span></div>
+      </div>
+      <div class="odds">
+        <button class="odd live"><span class="lbl">1</span><span class="val">2.15</span></button>
+        <button class="odd live"><span class="lbl">X</span><span class="val">3.60</span></button>
+        <button class="odd live"><span class="lbl">2</span><span class="val">3.10</span></button>
+        <button class="odd"><span class="lbl">Over 2.5</span><span class="val">1.75</span></button>
+        <button class="odd"><span class="lbl">Under 2.5</span><span class="val">2.05</span></button>
+        <button class="star"><i class="fa-regular fa-star"></i></button>
+      </div>
+    </article>
+
+    <article class="match">
+      <div class="match-head">
+        <span class="league"><i class="fa-solid fa-globe globe"></i> England Premier League</span>
+        <span class="live-pill">LIVE</span><span class="time">45'</span>
+        <span class="right"><i class="fa fa-signal"></i><span class="plus">+96</span></span>
+      </div>
+      <div class="match-body">
+        <div class="team"><span class="crest">AR</span>Arsenal</div>
+        <div class="score">1 <span class="dash">-</span> 0</div>
+        <div class="team r">Chelsea<span class="crest">CH</span></div>
+      </div>
+      <div class="odds">
+        <button class="odd live"><span class="lbl">1</span><span class="val">1.90</span></button>
+        <button class="odd live"><span class="lbl">X</span><span class="val">3.70</span></button>
+        <button class="odd live"><span class="lbl">2</span><span class="val">4.20</span></button>
+        <button class="odd"><span class="lbl">Over 2.5</span><span class="val">1.65</span></button>
+        <button class="odd"><span class="lbl">Under 2.5</span><span class="val">2.20</span></button>
+        <button class="star"><i class="fa-regular fa-star"></i></button>
+      </div>
+    </article>
+
+    <article class="match">
+      <div class="match-head">
+        <span class="league"><i class="fa-solid fa-globe globe"></i> Spain LaLiga</span>
+        <span class="live-pill">LIVE</span><span class="time">63'</span>
+        <span class="right"><i class="fa fa-signal"></i><span class="plus">+104</span></span>
+      </div>
+      <div class="match-body">
+        <div class="team"><span class="crest">BA</span>Barcelona</div>
+        <div class="score">3 <span class="dash">-</span> 1</div>
+        <div class="team r">Atletico Madrid<span class="crest">AT</span></div>
+      </div>
+      <div class="odds">
+        <button class="odd live"><span class="lbl">1</span><span class="val">1.45</span></button>
+        <button class="odd live"><span class="lbl">X</span><span class="val">4.50</span></button>
+        <button class="odd live"><span class="lbl">2</span><span class="val">6.00</span></button>
+        <button class="odd"><span class="lbl">Over 2.5</span><span class="val">1.55</span></button>
+        <button class="odd"><span class="lbl">Under 2.5</span><span class="val">2.40</span></button>
+        <button class="star"><i class="fa-regular fa-star"></i></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- CASINO -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-gamepad"></i> CASINO GAMES</div>
+      <a href="#" class="sec-link">View All <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="casino-grid">
+      <div class="casino-card">
+        <div class="casino-bg"><img src="images/aviator.jpg" alt="Aviator"/></div>
+        <span class="casino-tag hot">HOT</span>
+        <span class="casino-mult">x8.45</span>
+        <div class="casino-content">
+          <div class="casino-title">Aviator</div>
+          <div class="casino-players">21,252 playing</div>
+          <button class="casino-btn">Play Now</button>
+        </div>
+      </div>
+      <div class="casino-card">
+        <div class="casino-bg"><img src="images/penalty.jpg" alt="Penalty"/></div>
+        <span class="casino-tag new">NEW</span>
+        <div class="casino-content">
+          <div class="casino-title">Penalty Shootout</div>
+          <div class="casino-players">18,754 playing</div>
+          <button class="casino-btn">Play Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-star"></i> FEATURED MATCHES</div>
+      <a href="live-matches.html" class="sec-link">View All <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="chips">
+      <button class="chip active"><i class="fa-solid fa-trophy"></i>Premier League</button>
+      <button class="chip">LaLiga</button>
+      <button class="chip">Serie A</button>
+      <button class="chip">Bundesliga</button>
+      <button class="chip">Ligue 1</button>
+    </div>
+    <div class="feat-row">
+      <div class="feat-team"><span class="crest">BO</span>Bournemouth</div>
+      <div class="feat-time">Today<span class="date d-block">19:30</span></div>
+      <div class="feat-team r">Chelsea<span class="crest">CH</span></div>
+    </div>
+    <div class="feat-odds">
+      <button class="odd"><span class="lbl">1</span><span class="val">2.25</span></button>
+      <button class="odd"><span class="lbl">X</span><span class="val">3.40</span></button>
+      <button class="odd"><span class="lbl">2</span><span class="val">3.05</span></button>
+    </div>
+    <div class="feat-row">
+      <div class="feat-team"><span class="crest">LV</span>Liverpool</div>
+      <div class="feat-time">Tomorrow<span class="date d-block">21:00</span></div>
+      <div class="feat-team r">Man United<span class="crest">MU</span></div>
+    </div>
+    <div class="feat-odds">
+      <button class="odd"><span class="lbl">1</span><span class="val">1.75</span></button>
+      <button class="odd"><span class="lbl">X</span><span class="val">3.90</span></button>
+      <button class="odd"><span class="lbl">2</span><span class="val">4.20</span></button>
+    </div>
+    <div class="feat-row">
+      <div class="feat-team"><span class="crest">MC</span>Man City</div>
+      <div class="feat-time">Saturday<span class="date d-block">17:30</span></div>
+      <div class="feat-team r">Newcastle<span class="crest">NW</span></div>
+    </div>
+    <div class="feat-odds">
+      <button class="odd"><span class="lbl">1</span><span class="val">1.55</span></button>
+      <button class="odd"><span class="lbl">X</span><span class="val">4.20</span></button>
+      <button class="odd"><span class="lbl">2</span><span class="val">5.50</span></button>
+    </div>
+    <div class="feat-row">
+      <div class="feat-team"><span class="crest">TT</span>Tottenham</div>
+      <div class="feat-time">Sunday<span class="date d-block">15:00</span></div>
+      <div class="feat-team r">Aston Villa<span class="crest">AV</span></div>
+    </div>
+    <div class="feat-odds">
+      <button class="odd"><span class="lbl">1</span><span class="val">2.05</span></button>
+      <button class="odd"><span class="lbl">X</span><span class="val">3.55</span></button>
+      <button class="odd"><span class="lbl">2</span><span class="val">3.40</span></button>
+    </div>
+  </section>
+
+  <!-- TRENDING PREDICTIONS -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-fire"></i> TRENDING PREDICTIONS</div>
+      <a href="predictions.html" class="sec-link">All Tips <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="mini-preds">
+      <article class="mini-pred">
+        <div class="mp-top"><span>UCL · Group</span><span style="color:var(--gold)"><i class="fa fa-arrow-trend-up"></i> 92%</span></div>
+        <div class="mp-tip">Real Madrid vs Man City — <span class="gold">BTTS Yes @ 1.62</span></div>
+        <div class="mp-bottom"><div class="conf-mini"><i style="width:92%"></i></div><span class="pct">HOT</span></div>
+      </article>
+      <article class="mini-pred">
+        <div class="mp-top"><span>EPL · MD28</span><span style="color:var(--gold)"><i class="fa fa-arrow-trend-up"></i> 87%</span></div>
+        <div class="mp-tip">Arsenal vs Chelsea — <span class="gold">Arsenal -1 AH @ 1.85</span></div>
+        <div class="mp-bottom"><div class="conf-mini"><i style="width:87%"></i></div><span class="pct">HOT</span></div>
+      </article>
+      <article class="mini-pred">
+        <div class="mp-top"><span>LaLiga · R27</span><span style="color:var(--gold)"><i class="fa fa-arrow-trend-up"></i> 81%</span></div>
+        <div class="mp-tip">Barcelona vs Atletico — <span class="gold">Over 3.5 @ 2.10</span></div>
+        <div class="mp-bottom"><div class="conf-mini"><i style="width:81%"></i></div><span class="pct">UP</span></div>
+      </article>
+      <article class="mini-pred">
+        <div class="mp-top"><span>Bundesliga</span><span style="color:var(--gold)"><i class="fa fa-arrow-trend-up"></i> 84%</span></div>
+        <div class="mp-tip">Bayern vs Dortmund — <span class="gold">Bayern &amp; BTTS @ 2.30</span></div>
+        <div class="mp-bottom"><div class="conf-mini"><i style="width:84%"></i></div><span class="pct">HOT</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BET SLIP PREVIEW -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-ticket"></i> YOUR BET SLIP</div>
+      <a href="betslip.html" class="sec-link">Open Slip <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="slip-prev">
+      <div class="sp-row">
+        <div><div class="sp-pair">Real Madrid vs Man City</div><div class="sp-meta">1X2 · Real Madrid</div></div>
+        <div class="sp-odd">2.15</div>
+      </div>
+      <div class="sp-row">
+        <div><div class="sp-pair">Arsenal vs Chelsea</div><div class="sp-meta">Over 2.5 Goals</div></div>
+        <div class="sp-odd">1.65</div>
+      </div>
+      <div class="sp-row">
+        <div><div class="sp-pair">Barcelona vs Atletico</div><div class="sp-meta">BTTS · Yes</div></div>
+        <div class="sp-odd">1.72</div>
+      </div>
+      <div class="sp-foot">
+        <div><div class="lbl">3 Selections · Total odds 6.10</div><div style="color:#fff;font-weight:700;margin-top:2px">₦1,000 stake</div></div>
+        <div style="text-align:right"><div class="lbl">Potential</div><div class="val">₦6,100</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD MINI -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-trophy"></i> TOP PREDICTORS</div>
+      <a href="leaderboard.html" class="sec-link">Full Board <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="mini-lb">
+      <div class="mini-lb-row"><div class="rk gold">1</div><div class="who"><div class="av">AO</div><div><div class="nm">AdeOluwa_KING</div><div class="mt">86% win · 412 bets</div></div></div><div class="pr">₦2.4M</div></div>
+      <div class="mini-lb-row"><div class="rk gold">2</div><div class="who"><div class="av">CN</div><div><div class="nm">ChiomaNwosu</div><div class="mt">82% win · 388 bets</div></div></div><div class="pr">₦1.9M</div></div>
+      <div class="mini-lb-row"><div class="rk gold">3</div><div class="who"><div class="av">TS</div><div><div class="nm">TundeStrikes</div><div class="mt">79% win · 356 bets</div></div></div><div class="pr">₦1.6M</div></div>
+      <div class="mini-lb-row"><div class="rk">4</div><div class="who"><div class="av">EJ</div><div><div class="nm">EmekaJackpot</div><div class="mt">75% win · 301 bets</div></div></div><div class="pr">₦1.2M</div></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section reveal">
+    <div class="sec-head">
+      <div class="sec-title"><i class="fa-solid fa-quote-right"></i> WHAT WINNERS SAY</div>
+      <a href="about.html" class="sec-link">About Us <i class="fa fa-chevron-right"></i></a>
+    </div>
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <p>"Cashed out ₦1.2M on a 9-leg acca. NexBet's AI tips paid off — withdrawal hit my Opay in 40 seconds."</p>
+        <div class="who"><div class="av">DA</div><div><div class="nm">Daniel A.</div><div class="ct">Lagos · VIP Member</div></div></div>
+      </div>
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <p>"The live odds move fast and the boosted markets are unreal. Best sportsbook UI I've used, period."</p>
+        <div class="who"><div class="av">SK</div><div><div class="nm">Sade K.</div><div class="ct">Abuja · Pro Bettor</div></div></div>
+      </div>
+      <div class="testi">
+        <div class="stars">★★★★★</div>
+        <p>"24/7 support actually replies in seconds. Cashback Mondays saved my week — landed me ₦340K back."</p>
+        <div class="who"><div class="av">CO</div><div><div class="nm">Chinedu O.</div><div class="ct">Enugu · Member 2 yrs</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTERS -->
+  <section class="counter-band reveal">
+    <div class="counter"><div class="cn" data-to="2.4" data-suf="M+">0</div><div class="cl">Active Bettors</div></div>
+    <div class="counter"><div class="cn" data-to="18" data-pre="₦" data-suf="B+">0</div><div class="cl">Paid in Winnings</div></div>
+    <div class="counter"><div class="cn" data-to="87" data-suf="%">0</div><div class="cl">AI Tip Accuracy</div></div>
+    <div class="counter"><div class="cn" data-to="60" data-suf="s">0</div><div class="cl">Avg. Payout Time</div></div>
+  </section>
+
+  <div style="height:24px"></div>
+</main>
+
+<footer id="site-footer"></footer>
+
+<!-- FLOATING BETSLIP -->
+<a href="betslip.html" class="fab-betslip">
+  <span>0</span><small>Bet Slip</small>
+</a>
+
+<!-- BOTTOM NAV -->
+<nav class="bottom-nav">
+  <a href="index.html" class="bn-item active"><i class="fa-solid fa-house"></i>Home</a>
+  <a href="live-matches.html" class="bn-item"><i class="fa-solid fa-tower-broadcast"></i>Live</a>
+  <a href="betslip.html" class="bn-item"><i class="fa-solid fa-ticket"></i>Bet Slip</a>
+  <a href="leaderboard.html" class="bn-item"><i class="fa-solid fa-trophy"></i>My Bets</a>
+  <a href="menu.html" class="bn-item"><i class="fa-solid fa-bars"></i>Menu</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
